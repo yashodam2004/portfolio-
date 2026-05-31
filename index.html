@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yashoda V - AI/ML Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<script>
+window.addEventListener("load", function() {
+    document.querySelector(".loader").style.display = "none";
+});
+</script>
+<body>
+    <!-- Loading Screen -->
+    <div id="loader" class="loader">
+        <div class="loader-content">
+            <div class="spinner"></div>
+            <h1>Loading Portfolio...</h1>
+        </div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-gradient"></span>Yashoda Maharajapete
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button id="theme-toggle" class="theme-btn" title="Toggle Theme">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        <div class="progress-bar"></div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title fade-in">
+                    <span class="highlight">Hello, I'm</span><br>
+                    <span class="typing-text">Yashoda Maharajapete</span>
+                </h1>
+                <p class="hero-subtitle fade-in-delay">
+                    AI & Machine Learning Enthusiast | Problem Solver | Tech Innovator
+                </p>
+                <div class="hero-buttons fade-in-delay-2">
+                    <a href="#projects" class="btn btn-primary">View My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="floating-card">
+                    <div class="card-content">
+                        <i class="fas fa-brain"></i>
+                        <p>AI/ML</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p class="about-description">
+                       BE graduate in Artificial Intelligence and Machine Learning with strong skills in Python, SQL, and Object-Oriented Programming. Passionate about software development, problem-solving, and building innovative technology solutions.
+                    </p>
+                    <p class="about-description">
+                        My core strengths include <strong>Data Structures, Algorithms, and Python Programming</strong>. 
+                        I'm a quick learner who thrives on tackling real-world challenges through innovation and creative problem-solving.
+                    </p>
+                    <p class="about-description">
+                        Currently seeking opportunities to enhance my skills and contribute to impactful projects in the AI/ML industry.
+                    </p>
+                </div>
+                <div class="about-stats reveal">
+                    <div class="stat-item">
+                        <div class="stat-number">2+</div>
+                        <div class="stat-label">Projects Completed</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">8.33</div>
+                        <div class="stat-label">CGPA</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3+</div>
+                        <div class="stat-label">Technical Skills</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section education-section">
+        <div class="container">
+            <h2 class="section-title">Education</h2>
+            <div class="education-content">
+                <div class="education-card reveal">
+                    <div class="education-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="education-info">
+                        <h3>BE in Artificial Intelligence & Machine Learning</h3>
+                        <p class="education-duration">2023 - 2026</p>
+                        <p class="education-institution">G M Institute of Technology, Davangere</p>
+                        <p class="education-university">Visvesvaraya Technological University, Karnataka</p>
+                        <div class="education-badge">CGPA: 8.33</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            
+            <div class="skills-grid">
+                <div class="skill-card reveal" data-skill="DSA">
+                    <div class="skill-icon">
+                        <i class="fas fa-sitemap"></i>
+                    </div>
+                    <h4>Data Structures & Algorithms</h4>
+                    <p>Expert in DSA concepts and optimization</p>
+                </div>
+                
+                <div class="skill-card reveal" data-skill="Python">
+                    <div class="skill-icon">
+                        <i class="fab fa-python"></i>
+                    </div>
+                    <h4>Python Programming</h4>
+                    <p>Core language for AI/ML projects</p>
+                </div>
+                
+                <div class="skill-card reveal" data-skill="Web">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h4>Web Development</h4>
+                    <p>HTML, CSS</p>
+                </div>
+                
+                <div class="skill-card reveal" data-skill="Database">
+                    <div class="skill-icon">
+                        <i class="fas fa-database"></i>
+                    </div>
+                    <h4>Databases</h4>
+                    <p>SQL & Database Management</p>
+                </div>
+                
+                <div class="skill-card reveal" data-skill="AI/ML">
+                    <div class="skill-icon">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <h4>AI & Machine Learning</h4>
+                    <p>Deep Learning, NLP, Computer Vision</p>
+                </div>
+                
+                <div class="skill-card reveal" data-skill="Linux">
+                    <div class="skill-icon">
+                        <i class="fab fa-linux"></i>
+                    </div>
+                    <h4>Linux</h4>
+                    <p>Command line & System Administration</p>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Soft Skills</h2>
+            <div class="soft-skills">
+                <div class="soft-skill-tag reveal">Leadership & Teamwork</div>
+                <div class="soft-skill-tag reveal">Communication Skills</div>
+                <div class="soft-skill-tag reveal">Time Management</div>
+                <div class="soft-skill-tag reveal">Presentation Skills</div>
+                <div class="soft-skill-tag reveal">Problem Solving</div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 60px;">Languages</h2>
+            <div class="languages">
+                <div class="language-item reveal">
+                    <span class="lang-name">Kannada</span>
+                </div>
+                <div class="language-item reveal">
+                    <span class="lang-name">English</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+        <div class="container">
+            <h2 class="section-title">Projects</h2>
+            
+            <div class="projects-grid">
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                        <i class="fas fa-calendar-alt"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Doctor Appointment System</h3>
+                        <p class="project-desc">•	A web-based healthcare application that streamlines doctor scheduling and patient appointment booking through an intuitive interface built with HTML, CSS, PHP, and MySQL. It reduces waiting time and ensures efficient management of patient records.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                        <i class="fas fa-face-smile"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Face Recognition Based on Attendance Management System</h3>
+                        <p class="project-desc">An intelligent system that automates attendance by identifying individuals using real-time facial recognition with OpenCV and Python. It eliminates manual errors and ensures secure, contactless attendance tracking.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">KNN</span>
+                            <span class="tech-tag">OpenCV</span>
+                            <span class="tech-tag">Tkinter</span>
+                        </div>
+                        <p class="project-highlight">Advanced technique to capture and recognize unknown faces</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View Project</a>
+                        </div>
+                        <i class="fas fa-face-smile"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI Based Programming Log Classification System</h3>
+                        <p class="project-desc">Developed an AI-powered log classification system using Python, Machine Learning, and Streamlit to automatically identify and categorize programming errors in real time.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Python</span>
+                            <span class="tech-tag">Logistic Regression</span>
+                            <span class="tech-tag">CountVectorizer</span>
+                            <span class="tech-tag">Streamlit</span>
+                        </div>
+                        <p class="project-highlight">Advanced technique for automated log classification</p>
+                    </div>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-image">
+                        <div class="project-overlay">
+                            <a href="#" class="project-link">View project</a>
+                        </div>
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>AI-Powered Cyber Threat Prediction with Dynamic honeypot and Threat Diversion using Behavioural Analysis</h3>
+                        <p class="project-desc">•	Our project uses AI to analyze user behavior and predict cyber threats in real time. The system detects suspicious activity, sends attackers to honeypot, and updates a live dashboard. It provides proactive and intelligent cyber security protection </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">python,react.js,</span>
+                            <span class="tech-tag">node.js, express.js,</span>
+                            <span class="tech-tag">Random forest</span>
+                            <span class="tech-tag">Restful API, vite</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+<section id="contact" class="section contact-section">
+    <div class="container">
+        <h2 class="section-title">Let's Connect</h2>
+        <p class="contact-subtitle">
+            Open to internships, collaborations, and AI/ML opportunities. 
+            Feel free to reach out!
+        </p>
+
+        <div class="contact-wrapper">
+
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <div class="info-box">
+                    <h4>Email</h4>
+                    <p>ymaharajpete@gmail.com</p>
+                </div>
+
+                <div class="info-box">
+                    <h4>Contact</h4>
+                    <p>+91 9876543210</p>
+                </div>
+
+                <a href="https://www.linkedin.com/in/yashoda-maharajapete-733b42337" 
+                   target="_blank" 
+                   class="linkedin-btn">
+                    View LinkedIn Profile
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
